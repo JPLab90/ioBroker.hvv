@@ -1,0 +1,85 @@
+{
+	"common": {
+		"name": "hvv",
+		"version": "0.0.1",
+		"news": {
+			"0.0.1": {
+				"en": "initial release",
+				"de": "Erstveröffentlichung",
+				"ru": "Начальная версия",
+				"pt": "lançamento inicial",
+				"nl": "Eerste uitgave",
+				"fr": "Première version",
+				"it": "Versione iniziale",
+				"es": "Versión inicial",
+				"pl": "Pierwsze wydanie",
+				"uk": "Початкова версія",
+				"zh-cn": "首次出版"
+			}
+		},
+		"titleLang": {
+			"en": "HVV Departures",
+			"de": "HVV-Abfahrten",
+			"ru": "Отправления HVV",
+			"pt": "Partidas HVV",
+			"nl": "HVV-vertrek",
+			"fr": "HVV Départs",
+			"it": "Partenze HVV",
+			"es": "Salidas HVV",
+			"pl": "Odloty HVV",
+			"uk": "Відправлення HVV",
+			"zh-cn": "HVV 出发"
+		},
+		"desc": {
+			"en": "HVV Adapter to load departures and announcements",
+			"de": "HVV-Adapter zum Laden von Abfahrten und Ankündigungen",
+			"ru": "HVV-адаптер для загрузки отправлений и объявлений",
+			"pt": "Adaptador HVV para carregar partidas e anúncios",
+			"nl": "HVV Adapter om vertrektijden en aankondigingen te laden",
+			"fr": "Adaptateur HVV pour charger les départs et les annonces",
+			"it": "Adattatore HVV per caricare partenze e annunci",
+			"es": "Adaptador HVV para cargar salidas y anuncios",
+			"pl": "Adapter HVV do ładowania odjazdów i ogłoszeń",
+			"uk": "Адаптер HVV для завантаження відправлень і оголошень",
+			"zh-cn": "HVV 适配器用于加载出发和公告"
+		},
+		"authors": ["Jan-Patrick Pulver <jan@pulver.eu>"],
+		"keywords": ["hvv", "hamburg", "departures", "öpnv"],
+		"licenseInformation": {
+			"type": "free",
+			"license": "MIT"
+		},
+		"platform": "Javascript/Node.js",
+		"icon": "hvv.png",
+		"enabled": true,
+		"extIcon": "https://raw.githubusercontent.com/japapu90/ioBroker.hvv/main/admin/hvv.png",
+		"readme": "https://github.com/japapu90/ioBroker.hvv/blob/main/README.md",
+		"loglevel": "info",
+		"tier": 3,
+		"mode": "schedule",
+		"allowInit": true,
+		"type": "date-and-time",
+		"compact": true,
+		"connectionType": "cloud",
+		"dataSource": "poll",
+		"adminUI": {
+			"config": "json"
+		},
+		"dependencies": [
+			{
+				"js-controller": ">=6.0.11"
+			}
+		],
+		"globalDependencies": [
+			{
+				"admin": ">=7.0.23"
+			}
+		]
+	},
+	"native": {
+		"option1": true,
+		"option2": "42"
+	},
+	"objects": [],
+	"instanceObjects": []
+}
