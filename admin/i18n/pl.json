@@ -1,5 +1,23 @@
 {
+	"general_max_list": "Maksymalna liczba odlotów",
+	"general_max_list_help": "Maksymalna liczba odjazdów do wyświetlenia",
+	"general_max_time": "Maksymalny czas (minuty)",
+	"general_max_time_help": "Maksymalny czas w minutach pokazywania odjazdów",
+	"general_offset_time": "Przesunięcie czasu (minuty)",
+	"general_offset_time_help": "Przesunięcie w minutach, które należy dodać do bieżącego czasu wyszukiwania odlotu",
+	"general_schedule": "Harmonogram (wyrażenie cron)",
+	"general_schedule_help": "Wyrażenie Cron określające interwał aktualizacji (np. */5 * * * * co 5 minut) może również zawierać sekundy (np. */5 * * * * *), ale pomyśl o limitach szybkości API Geofox",
+	"general_settings": "Ustawienia ogólne",
+	"general_use_realtime": "Korzystaj z danych w czasie rzeczywistym",
+	"general_use_realtime_help": "Włącz lub wyłącz dane w czasie rzeczywistym dotyczące odjazdów (np. opóźnień)",
+	"geofox_api_help": "Aby korzystać z tego adaptera, potrzebujesz danych dostępu do interfejsu API HVV Geofox.<br>Możesz ubiegać się o dostęp w portalu dla programistów HVV. Po uzyskaniu danych uwierzytelniających wprowadź je w poniższych polach, aby umożliwić adapterowi pobranie danych o odjazdach z interfejsu HVV API.<br><b>Uwaga:</b> interfejs HVV API ma <b>limity szybkości</b>, dlatego należy mądrze wybierać harmonogram aktualizacji, aby uniknąć przekroczenia tych limitów.<br><br><b>Uwaga</b>: autouzupełnianie tabeli przystanków może nie działać poprawnie, jeśli dane uwierzytelniające API są nieprawidłowe lub występują problemy z siecią. Sprawdź, czy w dziennikach adaptera nie znajdują się komunikaty o błędach związane z dostępem do interfejsu API. Jeśli właśnie utworzyłeś tę instancję, musisz ją raz zapisać z poprawnymi poświadczeniami, aby autouzupełnianie działało.",
+	"geofox_api_help_link": "Strona pomocy API HVV",
+	"geofox_api_settings": "Ustawienia API Geofoxa",
+	"geofox_password": "Hasło Geofoxa",
+	"geofox_username": "Nazwa użytkownika Geofoxa",
+	"geofox_username_help": "Nazwa użytkownika dla API Geofox",
 	"hvv adapter settings": "Ustawienia adaptera dla hvv",
-	"option1": "opcja 1",
-	"option2": "opcja 2"
+	"stops_name_help": "Nazwa przystanku, który ma być monitorowany",
+	"stops_settings": "Przystanki",
+	"vehicleTypes": "Typy pojazdów"
 }

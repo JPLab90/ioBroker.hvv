@@ -1,5 +1,23 @@
 {
-	"hvv adapter settings": "Ajustes del adaptador para hvv",
-	"option1": "opción1",
-	"option2": "opción2"
+	"general_max_list": "Número máximo de salidas",
+	"general_max_list_help": "Número máximo de salidas a mostrar",
+	"general_max_time": "Tiempo máximo (minutos)",
+	"general_max_time_help": "Tiempo máximo en minutos para que se muestren las salidas",
+	"general_offset_time": "Desplazamiento de tiempo (minutos)",
+	"general_offset_time_help": "Desplazamiento en minutos para agregar a la hora actual para la búsqueda de salida",
+	"general_schedule": "Horario (expresión cron)",
+	"general_schedule_help": "La expresión cron para el intervalo de actualización (por ejemplo, */5 * * * * por cada 5 minutos), también puede contener segundos (por ejemplo, */5 * * * * *), pero piense en los límites de velocidad de la API de Geofox.",
+	"general_settings": "Configuraciones generales",
+	"general_use_realtime": "Utilice datos en tiempo real",
+	"general_use_realtime_help": "Activar o desactivar datos en tiempo real para salidas (por ejemplo, retrasos)",
+	"geofox_api_help": "Para utilizar este adaptador, necesita credenciales de acceso para la API de HVV Geofox.<br>Puede solicitar acceso en el portal para desarrolladores de HVV. Una vez que tenga sus credenciales, ingréselas en los campos a continuación para permitir que el adaptador obtenga datos de salida de la API HVV.<br><b>Atención:</b> La API HVV tiene <b>límites de velocidad</b>, así que elija sabiamente su programa de actualización para evitar alcanzar estos límites.<br><br><b>Tenga en cuenta</b>: Es posible que la función de autocompletar de la tabla de detención no funcione correctamente si las credenciales de la API son incorrectas o si hay problemas de red. Asegúrese de verificar los registros del adaptador para detectar cualquier mensaje de error relacionado con el acceso a la API. Si acaba de crear esta instancia, deberá guardarla una vez con las credenciales correctas para que funcione el autocompletado.",
+	"geofox_api_help_link": "Página de ayuda de la API HVV",
+	"geofox_api_settings": "Configuración de la API de Geofox",
+	"geofox_password": "contraseña de geofox",
+	"geofox_username": "nombre de usuario de geofox",
+	"geofox_username_help": "Nombre de usuario para la API de Geofox",
+	"hvv adapter settings": "Configuración del adaptador para hvv",
+	"stops_name_help": "Nombre de la parada a monitorear",
+	"stops_settings": "Paradas",
+	"vehicleTypes": "Tipos de vehículos"
 }

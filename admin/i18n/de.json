@@ -1,5 +1,23 @@
 {
-	"hvv adapter settings": "Adaptereinstellungen für hvv",
-	"option1": "Option1",
-	"option2": "Option2"
+	"general_max_list": "Maximale Anzahl Abfahrten",
+	"general_max_list_help": "Maximale Anzahl der anzuzeigenden Abfahrten",
+	"general_max_time": "Maximale Zeit (Minuten)",
+	"general_max_time_help": "Maximale Zeit in Minuten für die Anzeige der Abfahrten",
+	"general_offset_time": "Zeitversatz (Minuten)",
+	"general_offset_time_help": "Offset in Minuten, der zur aktuellen Zeit für die Abfahrtssuche addiert werden soll",
+	"general_schedule": "Zeitplan (Cron-Ausdruck)",
+	"general_schedule_help": "Cron-Ausdruck für das Aktualisierungsintervall (z. B. */5 * * * * für alle 5 Minuten), kann auch Sekunden enthalten (z. B. */5 * * * * *), aber denken Sie an die Limits der Geofox-API",
+	"general_settings": "Allgemeine Einstellungen",
+	"general_use_realtime": "Nutzen Sie Echtzeitdaten",
+	"general_use_realtime_help": "Echtzeitdaten für Abfahrten aktivieren oder deaktivieren (z. B. Verspätungen)",
+	"geofox_api_help": "Um diesen Adapter nutzen zu können, benötigen Sie Zugangsdaten für die HVV-Geofox-API.<br>Sie können den Zugang im HVV-Entwicklerportal beantragen. Sobald Sie Ihre Anmeldeinformationen haben, geben Sie diese in die Felder unten ein, damit der Adapter Abfahrtsdaten von der HVV-API abrufen kann.<br><b>Achtung:</b> Die HVV-API hat <b>Ratenbegrenzungen</b>. Wählen Sie daher Ihren Aktualisierungsplan mit Bedacht aus, um ein Erreichen dieser Begrenzungen zu vermeiden.<br><br><b>Bitte beachten Sie</b>: Die automatische Vervollständigung der Stopptabelle funktioniert möglicherweise nicht richtig, wenn die API-Anmeldeinformationen falsch sind oder Netzwerkprobleme vorliegen. Überprüfen Sie unbedingt die Adapterprotokolle auf Fehlermeldungen im Zusammenhang mit dem API-Zugriff. Wenn Sie diese Instanz gerade erst erstellt haben, müssen Sie sie einmal mit den richtigen Anmeldeinformationen speichern, damit die automatische Vervollständigung funktioniert.",
+	"geofox_api_help_link": "HVV-API-Hilfeseite",
+	"geofox_api_settings": "Geofox-API-Einstellungen",
+	"geofox_password": "Geofox-Passwort",
+	"geofox_username": "Geofox-Benutzername",
+	"geofox_username_help": "Benutzername für die Geofox-API",
+	"hvv adapter settings": "Adaptereinstellungen für HVV",
+	"stops_name_help": "Name der Haltestelle, die überwacht werden soll",
+	"stops_settings": "Haltestellen",
+	"vehicleTypes": "Fahrzeugtypen"
 }

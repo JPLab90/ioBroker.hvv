@@ -1,5 +1,23 @@
 {
-	"hvv adapter settings": "Paramètres d'adaptateur pour hvv",
-	"option1": "option1",
-	"option2": "option2"
+	"general_max_list": "Nombre maximum de départs",
+	"general_max_list_help": "Nombre maximum de départs à afficher",
+	"general_max_time": "Durée maximale (minutes)",
+	"general_max_time_help": "Temps maximum en minutes pour l'affichage des départs",
+	"general_offset_time": "Décalage horaire (minutes)",
+	"general_offset_time_help": "Décalage en minutes à ajouter à l'heure actuelle pour la recherche de départ",
+	"general_schedule": "Planification (expression cron)",
+	"general_schedule_help": "L'expression Cron pour l'intervalle de mise à jour (par exemple */5 * * * * toutes les 5 minutes), peut également contenir des secondes (par exemple */5 * * * * *), mais pensez aux limites de débit de l'API Geofox.",
+	"general_settings": "Paramètres généraux",
+	"general_use_realtime": "Utiliser des données en temps réel",
+	"general_use_realtime_help": "Activer ou désactiver les données en temps réel pour les départs (par exemple les retards)",
+	"geofox_api_help": "Pour utiliser cet adaptateur, vous avez besoin d'informations d'identification d'accès pour l'API HVV Geofox.<br>Vous pouvez demander l'accès sur le portail des développeurs HVV. Une fois que vous avez vos informations d'identification, saisissez-les dans les champs ci-dessous pour permettre à l'adaptateur de récupérer les données de départ de l'API HVV.<br><b>Attention :</b> L'API HVV a des <b>limites de débit</b>, alors choisissez judicieusement votre calendrier de mise à jour pour éviter d'atteindre ces limites.<br><br><b>Remarque</b> : La saisie semi-automatique de la table d'arrêt peut ne pas fonctionner correctement si les informations d'identification de l'API sont incorrectes ou en cas de problèmes de réseau. Assurez-vous de vérifier les journaux de l'adaptateur pour tout message d'erreur lié à l'accès à l'API. Si vous venez de créer cette instance, vous devez l'enregistrer une fois avec les informations d'identification correctes pour que la saisie semi-automatique fonctionne.",
+	"geofox_api_help_link": "Page d'aide de l'API HVV",
+	"geofox_api_settings": "Paramètres de l'API Geofox",
+	"geofox_password": "Mot de passe Geofox",
+	"geofox_username": "Nom d'utilisateur Geofox",
+	"geofox_username_help": "Nom d'utilisateur pour l'API Geofox",
+	"hvv adapter settings": "Paramètres de l'adaptateur pour hvv",
+	"stops_name_help": "Nom de l'arrêt à surveiller",
+	"stops_settings": "Arrêts",
+	"vehicleTypes": "Types de véhicules"
 }

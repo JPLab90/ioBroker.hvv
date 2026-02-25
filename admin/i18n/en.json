@@ -1,5 +1,23 @@
 {
+	"general_max_list": "Maximum number of departures",
+	"general_max_list_help": "Maximum number of departures to display",
+	"general_max_time": "Maximum time (minutes)",
+	"general_max_time_help": "Maximum time in minutes for departures to be shown",
+	"general_offset_time": "Time offset (minutes)",
+	"general_offset_time_help": "Offset in minutes to add to the current time for departure search",
+	"general_schedule": "Schedule (cron expression)",
+	"general_schedule_help": "Cron expression for the update interval (e.g. */5 * * * * for every 5 minutes), can also contain seconds (e.g. */5 * * * * *), but think about geofox API rate limits",
+	"general_settings": "General settings",
+	"general_use_realtime": "Use real-time data",
+	"general_use_realtime_help": "Enable or disable real-time data for departures (eg delays)",
+	"geofox_api_help": "To use this adapter, you need access credentials for the HVV Geofox API.<br>You can apply for access on the HVV developer portal. Once you have your credentials, enter them in the fields below to allow the adapter to fetch departure data from the HVV API.<br><b>Attention:</b> The HVV API has <b>rate limits</b>, so choose your update schedule wisely to avoid hitting these limits.<br><br><b>Please note</b>: The stop table autocomplete may not work properly if the API credentials are incorrect or if there are network issues. Make sure to check the adapter logs for any error messages related to API access. If you just created this instance you need to save it once with correct credentials to get the autocomplete working.",
+	"geofox_api_help_link": "HVV API Help Page",
+	"geofox_api_settings": "Geofox API settings",
+	"geofox_password": "Geofox password",
+	"geofox_username": "Geofox username",
+	"geofox_username_help": "Username for the Geofox API",
 	"hvv adapter settings": "Adapter settings for hvv",
-	"option1": "option1",
-	"option2": "option2"
+	"stops_name_help": "Name of the stop to be monitored",
+	"stops_settings": "Stops",
+	"vehicleTypes": "Vehicle types"
 }

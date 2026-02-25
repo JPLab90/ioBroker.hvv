@@ -1,5 +1,23 @@
 {
+	"general_max_list": "Numero massimo di partenze",
+	"general_max_list_help": "Numero massimo di partenze da visualizzare",
+	"general_max_time": "Tempo massimo (minuti)",
+	"general_max_time_help": "Tempo massimo in minuti per la visualizzazione delle partenze",
+	"general_offset_time": "Differenza oraria (minuti)",
+	"general_offset_time_help": "Offset in minuti da aggiungere all'ora corrente per la ricerca della partenza",
+	"general_schedule": "Pianificazione (espressione cron)",
+	"general_schedule_help": "L'espressione cron per l'intervallo di aggiornamento (ad esempio */5 * * * * per ogni 5 minuti), può anche contenere secondi (ad esempio */5 * * * * *), ma pensa ai limiti di velocità dell'API geofox",
+	"general_settings": "Impostazioni generali",
+	"general_use_realtime": "Utilizza dati in tempo reale",
+	"general_use_realtime_help": "Abilita o disabilita i dati in tempo reale per le partenze (es. ritardi)",
+	"geofox_api_help": "Per utilizzare questo adattatore, sono necessarie le credenziali di accesso per l'API HVV Geofox.<br>È possibile richiedere l'accesso sul portale per sviluppatori HVV. Una volta ottenute le credenziali, inseriscile nei campi sottostanti per consentire all'adattatore di recuperare i dati di partenza dall'API HVV.<br><b>Attenzione:</b> l'API HVV ha <b>limiti di velocità</b>, quindi scegli saggiamente la pianificazione degli aggiornamenti per evitare di raggiungere questi limiti.<br><br><b>Nota</b>: il completamento automatico della tabella di arresto potrebbe non funzionare correttamente se le credenziali API non sono corrette o se si verificano problemi di rete. Assicurati di controllare i log dell'adattatore per eventuali messaggi di errore relativi all'accesso API. Se hai appena creato questa istanza, devi salvarla una volta con le credenziali corrette per far funzionare il completamento automatico.",
+	"geofox_api_help_link": "Pagina della guida dell'API HVV",
+	"geofox_api_settings": "Impostazioni dell'API Geofox",
+	"geofox_password": "Password Geofox",
+	"geofox_username": "Nome utente Geofox",
+	"geofox_username_help": "Nome utente per l'API Geofox",
 	"hvv adapter settings": "Impostazioni dell'adattatore per hvv",
-	"option1": "opzione1",
-	"option2": "opzione2"
+	"stops_name_help": "Nome della fermata da monitorare",
+	"stops_settings": "Fermate",
+	"vehicleTypes": "Tipi di veicoli"
 }

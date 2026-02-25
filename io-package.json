@@ -43,27 +43,36 @@
 			"uk": "Адаптер HVV для завантаження відправлень і оголошень",
 			"zh-cn": "HVV 适配器用于加载出发和公告"
 		},
-		"authors": ["Jan-Patrick Pulver <jan@pulver.eu>"],
-		"keywords": ["hvv", "hamburg", "departures", "öpnv"],
+		"authors": [
+			"Jan-Patrick Pulver <jan@pulver.eu>"
+		],
+		"keywords": [
+			"hvv",
+			"hamburg",
+			"departures",
+			"öpnv"
+		],
 		"licenseInformation": {
 			"type": "free",
 			"license": "MIT"
 		},
 		"platform": "Javascript/Node.js",
 		"icon": "hvv.png",
-		"enabled": true,
+		"enabled": false,
 		"extIcon": "https://raw.githubusercontent.com/japapu90/ioBroker.hvv/main/admin/hvv.png",
 		"readme": "https://github.com/japapu90/ioBroker.hvv/blob/main/README.md",
 		"loglevel": "info",
 		"tier": 3,
-		"mode": "schedule",
+		"mode": "daemon",
 		"allowInit": true,
 		"type": "date-and-time",
 		"compact": true,
 		"connectionType": "cloud",
 		"dataSource": "poll",
+		"messagebox": true,
 		"adminUI": {
-			"config": "json"
+			"config": "json",
+			"tab": "materialize"
 		},
 		"dependencies": [
 			{
@@ -77,9 +86,39 @@
 		]
 	},
 	"native": {
-		"option1": true,
-		"option2": "42"
+		"tableStops": []
 	},
 	"objects": [],
-	"instanceObjects": []
+	"instanceObjects": [
+		{
+			"_id": "updated",
+			"type": "state",
+			"common": {
+				"name": "Updated time",
+				"type": "string",
+				"read": true,
+				"write": false
+			}
+		},
+		{
+			"_id": "departures_json",
+			"type": "state",
+			"common": {
+				"name": "Departures JSON",
+				"type": "string",
+				"read": true,
+				"write": false
+			}
+		},
+		{
+			"_id": "departures_html",
+			"type": "state",
+			"common": {
+				"name": "Departures HTML",
+				"type": "string",
+				"read": true,
+				"write": false
+			}
+		}
+	]
 }

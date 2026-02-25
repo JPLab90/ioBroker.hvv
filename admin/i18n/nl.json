@@ -1,5 +1,23 @@
 {
+	"general_max_list": "Maximaal aantal vertrekken",
+	"general_max_list_help": "Maximaal aantal afvaarten om weer te geven",
+	"general_max_time": "Maximale tijd (minuten)",
+	"general_max_time_help": "Maximale tijd in minuten voor weergave van vertrektijden",
+	"general_offset_time": "Tijdverschuiving (minuten)",
+	"general_offset_time_help": "Offset in minuten om toe te voegen aan de huidige tijd voor het zoeken naar vertrek",
+	"general_schedule": "Schema (cron-expressie)",
+	"general_schedule_help": "Cron-expressie voor het update-interval (bijvoorbeeld */5 * * * * voor elke 5 minuten), kan ook seconden bevatten (bijvoorbeeld */5 * * * * *), maar denk aan geofox API-snelheidslimieten",
+	"general_settings": "Algemene instellingen",
+	"general_use_realtime": "Gebruik realtime gegevens",
+	"general_use_realtime_help": "Real-time gegevens voor vertrekken (bijvoorbeeld vertragingen) in- of uitschakelen",
+	"geofox_api_help": "Om deze adapter te gebruiken, heeft u toegangsgegevens nodig voor de HVV Geofox API.<br>U kunt toegang aanvragen op de HVV-ontwikkelaarsportal. Zodra u over uw inloggegevens beschikt, voert u deze in de onderstaande velden in, zodat de adapter vertrekgegevens uit de HVV API kan ophalen.<br><b>Let op:</b> De HVV API heeft <b>snelheidslimieten</b>, dus kies verstandig uw updateschema om te voorkomen dat u deze limieten bereikt.<br><br><b>Let op</b>: het automatisch aanvullen van de stoptabel werkt mogelijk niet goed als de API-inloggegevens onjuist zijn of als er netwerkproblemen zijn. Zorg ervoor dat u de adapterlogboeken controleert op eventuele foutmeldingen met betrekking tot API-toegang. Als u deze instantie zojuist hebt gemaakt, moet u deze één keer opslaan met de juiste inloggegevens om de automatische aanvulling te laten werken.",
+	"geofox_api_help_link": "HVV API-helppagina",
+	"geofox_api_settings": "Geofox API-instellingen",
+	"geofox_password": "Geofox-wachtwoord",
+	"geofox_username": "Geofox-gebruikersnaam",
+	"geofox_username_help": "Gebruikersnaam voor de Geofox API",
 	"hvv adapter settings": "Adapterinstellingen voor hvv",
-	"option1": "optie1",
-	"option2": "optie2"
+	"stops_name_help": "Naam van de te bewaken halte",
+	"stops_settings": "Haltes",
+	"vehicleTypes": "Voertuigtypen"
 }

@@ -1,26 +1,128 @@
 {
 	"i18n": true,
-	"type": "panel",
+	"type": "tabs",
 	"items": {
-		"option1": {
-			"type": "checkbox",
-			"label": "option1",
+		"_geofox": {
+			"type": "panel",
+			"label": "geofox_api_settings",
 			"newLine": true,
 			"xs": 12,
-			"sm": 12,
-			"md": 6,
-			"lg": 4,
-			"xl": 4
+			"items": {
+				"geofox_api_help_panel": {
+					"type": "panel",
+					"innerStyle": { "fontSize": "1.5em" },
+					"newLine": true,
+					"xs": 12,
+					"items": {
+						"geofox_api_help": {
+							"type": "staticText",
+							"label": "geofox_api_help",
+							"newLine": true,
+							"xs": 9
+						},
+						"geofox_api_help_link": {
+							"type": "staticLink",
+							"href": "https://www.hvv.de/de/fahrplaene/abruf-fahrplaninfos/datenabruf",
+							"target": "_blank",
+							"label": "geofox_api_help_link",
+							"button": true,
+							"color": "primary",
+							"icon": "help",
+							"xs": 3
+						}
+					}
+				},
+				"divider1": {
+					"type": "divider",
+					"newLine": true,
+					"xs": 12
+				},
+				"geofox_username": {
+					"type": "text",
+					"label": "geofox_username",
+					"help": "geofox_username_help",
+					"newLine": true,
+					"xs": 12
+				},
+				"geofox_password": {
+					"type": "password",
+					"label": "geofox_password",
+					"help": "geofox_password_help",
+					"newLine": true,
+					"xs": 12
+				}
+			}
 		},
-		"option2": {
-			"type": "text",
-			"label": "option2",
+		"_options": {
+			"type": "panel",
+			"label": "general_settings",
 			"newLine": true,
 			"xs": 12,
-			"sm": 12,
-			"md": 6,
-			"lg": 4,
-			"xl": 4
+			"items": {
+				"schedule": {
+					"type": "cron",
+					"label": "general_schedule",
+					"help": "general_schedule_help",
+					"newLine": true,
+					"xs": 12,
+					"default": "*/5 * * * *",
+					"simple": true
+				},
+				"max_list": {
+					"type": "number",
+					"label": "general_max_list",
+					"help": "general_max_list_help",
+					"newLine": true,
+					"xs": 12,
+					"default": 30
+				},
+				"max_time": {
+					"type": "number",
+					"label": "general_max_time",
+					"help": "general_max_time_help",
+					"newLine": true,
+					"xs": 12,
+					"default": 60
+				},
+				"use_realtime": {
+					"type": "checkbox",
+					"label": "general_use_realtime",
+					"help": "general_use_realtime_help",
+					"newLine": true,
+					"xs": 12,
+					"default": true
+				},
+				"offset_time": {
+					"type": "number",
+					"label": "general_offset_time",
+					"help": "general_offset_time_help",
+					"newLine": true,
+					"xs": 12,
+					"default": 0
+				}
+			}
+		},
+		"_stops": {
+			"type": "panel",
+			"label": "stops_settings",
+			"newLine": true,
+			"xs": 12,
+			"items": {
+				"tableStops": {
+					"type": "table",
+					"xs": 12,
+					"items": [
+						{
+							"type": "autocompleteSendTo",
+							"command": "searchStation",
+							"title": "stop",
+							"attr": "stop",
+							"width": "90%",
+							"help": "stops_name_help"
+						}
+					]
+				}
+			}
 		}
 	}
 }

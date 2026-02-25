@@ -1,5 +1,23 @@
 {
-	"hvv adapter settings": "hvv的适配器设置",
-	"option1": "选项1",
-	"option2": "选项2"
+	"general_max_list": "最大出发次数",
+	"general_max_list_help": "显示的最大出发班次",
+	"general_max_time": "最长时间（分钟）",
+	"general_max_time_help": "显示出发时间的最长时间（分钟）",
+	"general_offset_time": "时间偏移（分钟）",
+	"general_offset_time_help": "添加到出发搜索的当前时间的偏移量（以分钟为单位）",
+	"general_schedule": "时间表（cron 表达式）",
+	"general_schedule_help": "更新间隔的 Cron 表达式（例如 */5 * * * * 每 5 分钟）也可以包含秒（例如 */5 * * * * *），但请考虑 geofox API 速率限制",
+	"general_settings": "常规设置",
+	"general_use_realtime": "使用实时数据",
+	"general_use_realtime_help": "启用或禁用出发的实时数据（例如延误）",
+	"geofox_api_help": "要使用此适配器，您需要 HVV Geofox API 的访问凭据。<br>您可以在 HVV 开发人员门户上申请访问权限。获得凭据后，请在下面的字段中输入凭据，以允许适配器从 HVV API 获取出发数据。<br><b>注意：</b>HVV API 有<b>速率限制</b>，因此请明智地选择更新计划，以避免达到这些限制。<br><br><b>请注意</b>：如果 API 凭据不正确或存在网络问题，停止表自动完成功能可能无法正常工作。请务必检查适配器日志中是否有与 API 访问相关的任何错误消息。如果您刚刚创建了此实例，则需要使用正确的凭据保存一次才能使自动完成功能正常工作。",
+	"geofox_api_help_link": "HVV API 帮助页面",
+	"geofox_api_settings": "Geofox API 设置",
+	"geofox_password": "地理狐密码",
+	"geofox_username": "地理狐用户名",
+	"geofox_username_help": "Geofox API 的用户名",
+	"hvv adapter settings": "hvv 的适配器设置",
+	"stops_name_help": "需要监控的站点名称",
+	"stops_settings": "站点",
+	"vehicleTypes": "车辆类型"
 }
