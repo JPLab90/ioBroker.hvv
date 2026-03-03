@@ -259,6 +259,9 @@ class Hvv extends utils.Adapter {
 	//  * @param {ioBroker.Message} obj
 	//  */
 	async onMessage(obj) {
+		
+		this.log.debug(`Received message: ${JSON.stringify(obj)}`);
+
 		if (typeof obj === 'object' && obj.command) {
 			if (obj.command === 'searchStation') {
 				let results = [];
